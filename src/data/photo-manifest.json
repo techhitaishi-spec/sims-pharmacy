@@ -1,0 +1,434 @@
+{
+ "labs/organ-bath-lesson": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAsAA4BaJZACdH8AFS19dAAA+MIKkgjgyOtWytMWji8OX0STssAmPYwsMoYT8omKgzHmxLvWYvuc1Mx+CsNR+TW17vp4zSS5OO7YTsuegWwQUaWrWRg3TrAAAA=="
+ },
+ "labs/tablet-press-lesson": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJQBOgCLWtBpnkJ0AAPwbbRMiYBDu9SxCneV5wZTHInnt2TyuwdF1cNsJx3t8o6dwvdBCLBRtomRoFiwbFQlmWXEAXVxUJFJ6B2Mgm3MAAA=="
+ },
+ "chemistry/models-class": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQAgCdASoQAAsAA4BaJQBOgCHuKW6moF+AAP7f9rq91sfAqWBN7oqo2doFFqcWFTI4x+15ofjToywQ6nnV5cQzC45yw9vzIoiz0JPKPmeefvcGLsa8Q9QOEKb1AV2fnLfEPAbEAAA="
+ },
+ "students/five-at-the-bench": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwAgCdASoQAAsAA4BaJYwCdAYtV2frfieyAAD+12EF91OK5XJF9mNkNgD0YOr9rxsm5EP7p1Jfn2QKi+vzzMDXOh5Baa2krPE2MFJNSurNaXUxasKsOzmy7kxpiWyUo4Oj43I7HhsSYCW4AAA="
+ },
+ "labs/machine-room": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsAA4BaJYwCdADzsfcJAAD+m4ERT7bCSCHKkCCnKEWo7SxKc1QNeEEBKVnXuZg706V+6HXqk9DmmEONwAAA"
+ },
+ "chemistry/models-on-the-table": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQAAsAA4BaJbACdAEfwHKm5brgAP4m+maMNhvkkMrCp0BMTv9iYxCxTj7G9wJovVpNN0dA+uwAAA=="
+ },
+ "students/checking-the-record": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAsAA4BaJZQAD5JxeAHE86tsYAD+6EnvFBMDW1rrcaslfxrwbcyOHCZABeiKxfLpmlhDNGHt+UG6ujJEWP85izQarkiJrsQt+0hol4fhVnSZL8Hylk45Pl4AAA=="
+ },
+ "library/discussion": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJbACdAEHK+X9SjEAAP6RWw25OJqA0D1YfOkYTIX1sFS7Tb8W1r9kHrNcPqswXvaf7z3e0DEUeGHI5L8vIAwLvDIdxQoAP1lruNaaKwAAAA=="
+ },
+ "labs/rotary-evaporator": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAsAA4BaJZQC7AB8Oh2fSAD+05Xu3qoiLDc2tass3tBBNI9r4IDdz+Un4XiytByaECE+vjTCkyfISSSYqZkCNI1yv+DrCejd/FPm0Imj2ntAAAA="
+ },
+ "people/principal": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJZgCdH8AFllLs68gAP49uW2tL6igJGXBkPDjLcGDjCyXn1IMz7MlPHeXEVdW/pu/k1tZEzjXEdt2USxAwt3I+rLkfOWtLVQmXBQ/OvBgAAAA"
+ },
+ "campus/walking-together": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACQAgCdASoQAAsAA4BaJYgCdBHAH+wvu+CePZpEgAD+sjxy7S05c4M7ycNNk+DYyia820j7vrG1XNV7/3fhxaaB433gSvjifNivuB8+dhKtO2mOnHuMg77JjBLA/QAu96AVxK1C+Y6k4AAA"
+ },
+ "people/principal-office": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJYgCdADiQ/1pq68AAPz8sNWXSBgLQkMWUv9W52/SAmONuApyiyuLzUvgdflBOEYrySjElzB7MZCiTF8qxj/d2yCzey+BURHy1WFhjrtSoAAA"
+ },
+ "classes/teacher-among-students": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAsAA4BaJQBOgBe6B0P8XIAA/pBXSRHiA+NZkmBwqvqqzdkAcaSz0P9RxJI5zSSWpipIcYh9Ldl1bBcvG8bl/CSrGTbiAwDHA4AA"
+ },
+ "classes/lecture-hall": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAsAA4BaJQBOgBbQzIhD4AD+W+XiVdK0CzljMmzXMfZ33WXBNcAJWC+sVbGgflaYsvEkpG+F02O470ilorIpe0qKfY/YTm/UeYadIAA="
+ },
+ "chemistry/record-and-models": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdACLJZyOHCtMkUwAA/iLJucKu52ztZTc9m7mPuIJbk2HJzrfRPj2PxwkrtcLLidp7smPQ+J80tqUMc1uPsZZJME3JypCToQAA"
+ },
+ "labs/at-the-tablet-press": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJQBWABu13Bo0eQAA9rY1ls0QvHK/k99fRGR75WI36umTOutJ2URx/jqwxFxKLvKQrIToEK1/pBgJ/LJ6Mxjcd4Z2E5XwnAAAAA=="
+ },
+ "library/by-the-window": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJQBdgB9TbeLLJCwAAP62kShQuO5ddydo6TTlM6+dKCJ8bRtHOijhd84BrbyN2SsICmsg+MvR2kSkKgjWTwfcrAfHZsrmtNkm8BACC3GAAA=="
+ },
+ "library/student-with-textbook": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAsAA4BaJagCdAD8LokUinutAAD+68D15ZCQBOMhHD6K0M7eSX7I9QfhwrE0c/vqfiuSlpG5u3zNt20ogkbZuSJitiakLTcioxSx6WsthdCzhh3dsWi58GeAAA=="
+ },
+ "labs/evaporator-questions": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAsAA4BaJZQAD5AvJzIN534IAAD+04qE1coj5y7I8BQ3xDUGCzMsTaTnQOxjAjrKyLMooOj9sTXHpXwf5JZKqMNhq0rOWJK115QGMo/j25OAAAA="
+ },
+ "labs/evaporator-close": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAsAA4BaJZQC7AD0TH7n7XMGAAD+04dkEc3yJ50fTs1UJWIovubRay5PIx4ZZPvlnWDwCghW3nrleHPvj4JrsKbmM1ZDa3WAGm0F4SIAs8BgAAA="
+ },
+ "labs/granulation-steps": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJQBOgBuMRr1ChAAA+/dlPljMMZBdzIr+XS279OoG/twdpD9p0LdylJjnetxrWZISwUb5qAKkPczYKE49ZOlAObS4Oy4qY/8JwAAA"
+ },
+ "labs/organ-bath-questions": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJZgCdAYwxvQ0mFc3kAD8Z5gA3W2KtVdupshKKvXRNT29Za+l8H15Mgfi1qyavZfdvM/AD9F1Xns1ZwMp8q68X0Tx46JRGAA="
+ },
+ "chemistry/model-in-hand": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdIKoDgBohQjufef3j72voAPzGU6Xr4+HJhXNrR3wsK9jOSxSR4P/1/OqToxgGz1YrMMFwB23k3oVaxv6GoKxA6scxWVFpxcka5bg4KNAqkAelZPFnDCwXCrhDnx0BsLyBN/rJS9CInUOlDiwA"
+ },
+ "library/reading-hall": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQAAsAA4BaJYgCdAEXaYMPD1G4MAD9+j1N4a7d+zgW31ve66cviyJ8spWxu9sAVSKxLnuAW8EElj4fK/0Tb11O+kXg283mwArgQ2eA4tAAAA=="
+ },
+ "labs/machine-room-team": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoQAAsAA4BaJYwCdAYwnwPg1GRksQAA+VfSO5JPaa1LjWVwxMwtARw5bb//FCrFY4fJaaXMHOEzHcuCN5qvu0yzrmNA2wFbvrEYKt72VSmeG3BnA16F/2jgIyGgg5gA"
+ },
+ "students/working-it-out": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAQCdASoQAAsAA4BaJZQAD5LOHUU+aTAA/udXXWCwbl9HOxDo1qEeRkSkpaQNCL4K1xQ1Dg2geblNNCe9WWq0klgu+PIKJzl9oLBd47G3VTlY4dwQ8POWW06nLSYPlAAM4AAA"
+ },
+ "students/listening": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBACdASoQABgAPu1iqk2ppaQiMAgBMB2JaACdABjSr/3HjLDbbXjRJwAA/texQ4e+yQdCSRfn+4Yyu3KESMzEb+5PCHQz6np6Z3rxOEfBOyEmMNpo7tuffbXBIs7NjY0fwg+nFhkTM8KT6fjS2jQSg8YUkHJIn+mheijJ5NwuVUXiADZMYv0q0PtNttbiI5ByX6/AQurfOq9GGFkAAA=="
+ },
+ "classes/question-time": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAsAA4BaJZQAD5YtZnQVaP9KAAD+lq8HPBTe7QzXDz9AqP944FLAW2mC05ed38MoJ/aRaaTE5yAdNiEqmRwLHlZyOIxJduiakpKvi7pS4vS/j9DBbH+SAAA="
+ },
+ "library/teacher-at-the-shelves": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJZgCdAEQdqNrD81T0AD8pofwfadbHekiazUwSrDal1A5+qUjU1OYy0NR8aYxedlkMfEs8lPThG88OKC5T4GUK0VVvUjQAAA="
+ },
+ "campus/dress-day": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJQBOgMYJ2LHfDgAA/gkKTSCoMIrU6eHQlYMbrp5VAMV2n5oUPJYT6OFh3lS30lXaEwykTMdZ5D2UgljN2cUFGyKk96JfJ9hukXvPw7HogUB4AAA="
+ },
+ "students/a-laugh-at-the-bench": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQAgCdASoQAAsAA4BaJYwC7AYuHjq5LWoAAP63qbUHpON9tv5F03VyrxPa8mlXi23bJBlZCO4jfwKJSPbFw1lPnxDdRTbED9AzTZV+Q4c6KRkRNPQzR4f50YoxoL9N/lOW6XRu71hJtgAA"
+ },
+ "classes/front-row-smile": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJZwCw7YtBcn5kGAA9HZAyeTOO13uZ1+T74apsMrkTM0kvkWBttDcW6bUpDD48fB9vI5V/QdFHiFGc0wS3/cH1GP1hu1hrkAAAA=="
+ },
+ "classes/writing": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJQBOgMXrkS4RxbIAAPyMm06VdhM0f+uYyHEGe9mw6GWSyJ3Ry0gKwiT4pT5uhuBABlZv34/Fjuh7Q3ANfEUsgnSSwTAIboycsDluYdSKAAAA"
+ },
+ "campus/avenue": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdMoACYItZXCl2yhGXgAD+thS+7eyOAuszbieCi1wxJIb6rmNlpait/slg/S1X5ZLmtNPuJHmFoM7aJa2PxGj6EeiBJ2ezbvIf5vOHdzUpcsoZc4hFEcuTgKphdNZAqLYwDZ7iWlTJ5g7kSlV7yWrhcAAA"
+ },
+ "campus/faculty-on-campus": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBWAAunIY0dgrteiVQAA/tXgtgcyVP86YZfpVT/Nvy7eUGNI9yf8E6i7kzEnOwcugWZYp4PLTFFLJ1UwV+2lUHOALFoQrxMD6gF7RE2OpV1I9fAS1RPnNSdQ9kuxkAxtrLmm5AA="
+ },
+ "chemistry/looking-at-bonds": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQAgCdASoQAAsAA4BaJQBOiP/wPofoZ7sAAP7gBl+W4EbSsov3bcR75Em9NoIBnravXmBQn5c7QhpNwTOzoekZgHTn63ZnbTrB1lnZElqdkUEmVWbbX1P7xWXP7QUYtvVA/Hu7KTIQxQzQAAA="
+ },
+ "classes/full-house": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQAAsAA4BaJYwCdAEN8MHm8AQrAAD+mAglba/8csMD6dgAml9z+EWQ78/Hxr7aT9pazVdhSaNChPRtCuxVYDR+iDKrU57/CjBKCvOwJsAAAA=="
+ },
+ "classes/between-lessons": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJQBdkCYi/pTX4YwAywgG9fJ8d5+gyb/4UvI4x7c1Db/p6LbIVR2hevQ6aV9YGlqt4234nz/8FgLT8G2GGviKFg+bUkleToAAAA=="
+ },
+ "campus/celebration": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJZACdAEHHSfOgAAA/rYfKCnef8VbNuR4VHAeEUzaz8dtbev0ffQwY2sGkTzyqBcSNJOdCZl6yE+AXfKgTRsNbpO4GU7a6YHoQAKw8PcL5VuAAAA="
+ },
+ "campus/college-block": {
+  "w": 2400,
+  "h": 884,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoQAAYAA4BaJZwAAqFBy8PAAP7t7u9BiwNRzYoIxMRIV9GkHFNXNDZZAA3IDCN3fO8O38HtvmAkpBWAAAA="
+ },
+ "people/secretary": {
+  "w": 1779,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABwBACdASoQABYAPu1iqU2ppaOiMAgBMB2JbACdMoRwACx1UT1ws0GcWb6CMAD+1euruYNk3b1n194lHffokf8L8x1VH0IQ7vOSkKxp/NOOgScT/zwVf0lcaIpYaq+QBWpOi0+8hNQJKXyeIb9V+YnXkd6vVXr/FBB4apnWC+he7GUY+K/xhV3FQ08zxB+gtWWZcYbr1OlWfSd9bDV5luHNAAA="
+ }
+}

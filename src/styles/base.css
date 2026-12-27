@@ -1,0 +1,43 @@
+:root {
+  --green-950: #082415; --green-900: #0b2e1a; --green-800: #0f3d24; --green-700: #17502f; --gold: #d2ac58; --gold-pale: #f0dc9e; --ivory: #faf8f3; --cream: #f1e8d5; --espresso: #2b180f; --brown: #45281a; --amber: #7a4a1f; --ink: #14251c;
+  --soft: #c9d3c6; --rule: rgb(210 172 88 / 0.32);
+  --gutter: clamp(1.25rem, 4.6vw, 5rem); --bar: 80px; --gap: clamp(3.5rem, 6.4vw, 6.4rem);
+  --glide: cubic-bezier(0.16, 0.84, 0.24, 1); --turn-ease: cubic-bezier(0.7, 0, 0.2, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5.5rem; background: var(--green-950); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body { margin: 0; font-family: var(--font-instrument), system-ui, sans-serif; font-size: 1rem; line-height: 1.62; color: var(--ivory); background: var(--green-950); -webkit-font-smoothing: antialiased; }
+main { overflow-x: clip; } main:focus { outline: none; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; } ul, ol { list-style: none; }
+h1, h2, h3 { font-family: var(--font-besley), Georgia, serif; font-weight: 480; text-wrap: balance; letter-spacing: -0.012em; }
+h1 { font-size: clamp(1.95rem, 3.3vw, 3rem); line-height: 1.12; } h2 { font-size: clamp(1.55rem, 2.35vw, 2.2rem); line-height: 1.18; } h3 { font-size: 1.14rem; line-height: 1.32; letter-spacing: 0; font-weight: 560; }
+h1 em { font-style: normal; color: var(--gold-pale); } p { text-wrap: pretty; max-width: 58ch; }
+img { display: block; max-width: 100%; height: auto; background-size: cover; background-position: center; }
+a { color: inherit; } button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
+:focus-visible { outline: 3px solid var(--gold-pale); outline-offset: 3px; }
+.icon, .hex-icon { flex: none; } .defs { position: absolute; }
+.wrap { padding-inline: var(--gutter); max-width: 1560px; margin-inline: auto; width: 100%; }
+.skip { position: fixed; z-index: 100; left: 1rem; top: -5rem; padding: 0.8rem 1.2rem; background: var(--gold); color: var(--espresso); font-weight: 650; } .skip:focus { top: 1rem; }
+.row { display: flex; flex-wrap: wrap; gap: 0.75rem; } .after { margin-top: 2.2rem; }
+.hex-art path { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; } .hex-art .s { fill: currentColor; fill-opacity: 0.26; stroke: none; }
+
+[data-reveal] { transition: opacity 0.8s var(--glide) var(--d, 0ms), transform 1s var(--glide) var(--d, 0ms); }
+[data-reveal="left"] { --x: -5rem; } [data-reveal="right"] { --x: 5rem; } [data-reveal="top"] { --y: -4rem; } [data-reveal="bottom"] { --y: 4rem; }
+html[data-js] [data-reveal]:not([data-in], [data-reveal="hex"], [data-reveal="draw"]) { opacity: 0; transform: translate3d(var(--x, 0), var(--y, 0), 0); }
+[data-reveal="hex"] > :first-child { clip-path: polygon(25% -45%, 75% -45%, 130% 50%, 75% 145%, 25% 145%, -30% 50%); transition: clip-path 1.3s var(--turn-ease) var(--d, 0ms); }
+html[data-js] [data-reveal="hex"]:not([data-in]) > :first-child { clip-path: polygon(46% 42%, 54% 42%, 58% 50%, 54% 58%, 46% 58%, 42% 50%); }
+.line { display: block; overflow: hidden; padding-bottom: 0.16em; margin-bottom: -0.1em; } .line > span { display: block; animation: rise 1.1s var(--glide) both 0.2s; } .line + .line > span { animation-delay: 0.34s; }
+@keyframes rise { from { transform: translateY(112%); } } @keyframes fade-up { from { opacity: 0; transform: translateY(1.4rem); } }
+[data-parallax] { transform: translate3d(0, var(--shift, 0), 0); will-change: transform; }
+
+/* Page change: a capsule parts to show the next page */
+.opening { display: none; }
+html[data-nav] .opening { display: block; position: fixed; z-index: 60; inset: 0; pointer-events: none; } .opening i { position: absolute; left: 0; right: 0; height: 50.2%; } .opening i:first-child { top: 0; background: var(--gold); animation: part-up 0.8s var(--turn-ease) both; } .opening i:last-child { bottom: 0; background: var(--brown); animation: part-down 0.8s var(--turn-ease) both; }
+@keyframes part-up { to { transform: translateY(-101%); } } @keyframes part-down { to { transform: translateY(101%); } }
+
+@media (max-width: 899px) { :root { --bar: 66px; } [data-reveal="left"] { --x: -2rem; } [data-reveal="right"] { --x: 2rem; } [data-reveal="bottom"] { --y: 2.4rem; } }
+@media (prefers-reduced-motion: reduce) {
+  *:not(.scrub), *::before, *::after { animation: none !important; transition: none !important; }
+  html[data-js] [data-reveal]:not([data-in]), html[data-js] [data-reveal]:not([data-in]) > :first-child { opacity: 1 !important; transform: none !important; clip-path: none !important; } html[data-nav] .opening { display: none; }
+}
